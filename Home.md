@@ -12,7 +12,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![An image of a racoon. ](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/DALL%C2%B7E%202024-01-06%2011.50.36%20-%20A%20joyful%20cartoon%20raccoon%20playing%20on%20a%20computer%20in%20a%20magical%20forest%20setting%2C%20surrounded%20by%20vibrant%2C%20psychedelic%20colors%20and%20whimsical%20trees.png)
+![An image of a racoon. ](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/racoon%20small.jpg)
 
 ## Heading 2
 
