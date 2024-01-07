@@ -14,6 +14,9 @@
 
 **Languages**: English, Spanish, French, German, Japanese
 
+**System Requirenments**: Requires iOS 13.0 or later. Compatible with iPhone, iPad, and iPod touch.
+   Android: Requires Android 6.0 and up.
+
 
 
 ## Welcome to Raccoon's Adventure!
@@ -124,11 +127,6 @@ See this online guide for app installation!
    No third-party advertising.
    Strong encryption for user data.
 
-
-##### System Requirements
-
-   iOS: Requires iOS 13.0 or later. Compatible with iPhone, iPad, and iPod touch.
-   Android: Requires Android 6.0 and up.
 
 
 ##### **Feedback**
