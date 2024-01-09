@@ -15,5 +15,5 @@ Subtitle Edit 3.6.8 is a versatile software tool designed for editing and creati
 
 
 ### Example
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/waveform%20visualization%20of%20your%20text.png)
 
