@@ -13,7 +13,7 @@ Before beginning the translation process, ensure you have the following:
 ### Steps
 
 - Open the Subtitle File: Launch Subtitle Edit 3.6.8 and open the subtitle file you wish to translate.
-- Select the Source Language: Go to the 'Language' menu and choose the original language of your subtitle file.
+- Choose your Settings: Go to the 'Options' menu, and then to "Settings" to set max. line lenght, optimal chars/sec. etc.
 - Choose the Target Language: Select the language you want to translate your subtitles into.
 - Start Translation:
   For manual translation: Click on each line of the subtitle and type the translation in the target language.
@@ -31,11 +31,11 @@ After completing these steps, you will have a subtitle file translated into your
 - Click on 'File', then 'Open', and select the English subtitle file for your movie.
 
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/1.jpg)
-![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/1%20and%202%20merged.jpg)
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/2.jpg)
 
 **Set Source Language:**
- - Navigate to the 'Language' menu.
- - Choose 'English' as the source language.
+ - Navigate to the 'Options' menu.
+ - Choose 'Settings' and adjust the options.
 
 **Set Target Language:**
 - In the same menu, select 'Polish' as the target language for translation.
