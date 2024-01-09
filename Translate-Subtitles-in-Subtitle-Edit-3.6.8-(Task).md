@@ -34,7 +34,9 @@ After completing these steps, you will have a subtitle file translated into your
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/2.jpg)
 
 **Open the Video File:**
-https://github.com/AleksandraRadlak/writing-samples-1/blob/main/video%201.jpg
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/video%201.jpg)
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/video%202.jpg)
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/video%203.jpg)
 
 **Choose your Settings:**
  - Navigate to the 'Options' menu.
