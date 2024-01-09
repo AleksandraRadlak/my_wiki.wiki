@@ -25,33 +25,32 @@ Before beginning the translation process, ensure you have the following:
 After completing these steps, you will have a subtitle file translated into your target language. The translated file should be synchronized with the video and ready for use.
 
 ### Example
-    Open the Subtitle File:
-        Start Subtitle Edit 3.6.8.
-        Click on 'File', then 'Open', and select the English subtitle file for your movie.
 
-    Set Source Language:
-        Navigate to the 'Language' menu.
-        Choose 'English' as the source language.
+**Open the Subtitle File:**
+- Start Subtitle Edit 3.6.8.
+- Click on 'File', then 'Open', and select the English subtitle file for your movie.
 
-    Set Target Language:
-        In the same menu, select 'Polish' as the target language for translation.
+**Set Source Language:**
+ - Navigate to the 'Language' menu.
+ - Choose 'English' as the source language.
 
-    Begin Translation:
-        For automatic translation: Click on 'Tools', then select 'Auto-translate'. Choose an online translation service from the list.
-        Wait for the translation process to complete. The subtitles are now translated into Polish.
+**Set Target Language:**
+- In the same menu, select 'Polish' as the target language for translation.
 
-    Manual Corrections:
-        Review each translated subtitle line.
-        Make manual adjustments where necessary to ensure context and idiomatic expressions are correctly translated.
-        Pay attention to the timing of the subtitles to ensure they match the spoken dialogue in the movie.
+**Begin Translation:**
+- For automatic translation: Click on 'Tools', then select 'Auto-translate'. Choose an online translation service from the list.
+-Wait for the translation process to complete. The subtitles are now translated into Polish.
 
-    Save the Translated File:
-        After reviewing and editing, go to 'File' and click on 'Save As'.
-        Choose the desired format (e.g., .srt) and save the new Polish subtitle file.
+**Manual Corrections:**
+- Review each translated subtitle line.
+- Make manual adjustments where necessary to ensure context and idiomatic expressions are correctly translated.
+- Pay attention to the timing of the subtitles to ensure they match the spoken dialogue in the movie.
 
-    Testing:
-        Load the movie and the new Polish subtitle file in a media player.
-        Watch segments of the movie to ensure the subtitles appear correctly timed and are contextually accurate.
-        Make any final adjustments in Subtitle Edit if necessary.
+After reviewing and editing, go to 'File' and click on 'Save As'. Choose the desired format (e.g., .srt) and save the new Polish subtitle file.
+
+**Testing:**
+- Load the movie and the new Polish subtitle file in a media player.
+- Watch segments of the movie to ensure the subtitles appear correctly timed and are contextually accurate.
+- Make any final adjustments in Subtitle Edit if necessary.
 
 By following these steps, you now have a movie with Polish subtitles, accurately translated and synchronized from the original English version.
