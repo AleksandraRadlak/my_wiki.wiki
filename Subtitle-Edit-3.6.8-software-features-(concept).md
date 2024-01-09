@@ -1,6 +1,6 @@
 ## Subtitle Edit 3.6.8 software features
 
-### Subtitle Edit 3.6.8: What is it?
+### Subtitle Edit 3.6.8: what is it?
 Subtitle Edit 3.6.8 is a versatile software tool designed for editing and creating subtitles for video content, enabling users to synchronize, adjust, and translate subtitles with ease and efficiency.
 
 ### Subtitle Edit 3.6.8: features
