@@ -37,6 +37,8 @@ After completing these steps, you will have a subtitle file translated into your
  - Navigate to the 'Options' menu.
  - Choose 'Settings' and adjust the options.
 
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/3.jpg)
+
 **Set Target Language:**
 - In the same menu, select 'Polish' as the target language for translation.
 
