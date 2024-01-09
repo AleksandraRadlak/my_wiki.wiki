@@ -45,6 +45,8 @@ After completing these steps, you will have a subtitle file translated into your
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/5.jpg)
 
 - For automatic translation: Click on'Auto-translate'. Choose an online translation service from the list.
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/6.jpg)
+
 - Wait for the translation process to complete. The subtitles are now translated into Polish.
 
 **Manual Corrections:**
