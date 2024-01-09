@@ -14,6 +14,6 @@ Subtitle Edit 3.6.8 is a versatile software tool designed for editing and creati
 | **Spell Check** | Includes a spell-checking feature to ensure accuracy in the subtitles. |
 
 
-
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
