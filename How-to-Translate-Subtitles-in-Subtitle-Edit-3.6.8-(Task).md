@@ -14,7 +14,6 @@ Before beginning the translation process, ensure you have the following:
 
 - Open the Subtitle File: Launch Subtitle Edit 3.6.8 and open the subtitle file you wish to translate.
 - Choose your Settings: Go to the 'Options' menu, and then to "Settings" to set max. line lenght, optimal chars/sec. etc.
-- Choose the Target Language: Select the language you want to translate your subtitles into.
 - Start Translation:
   For manual translation: Click on each line of the subtitle and type the translation in the target language.
   For automatic translation: Use the 'Auto-translate' feature, which utilizes online translation services.
@@ -33,14 +32,13 @@ After completing these steps, you will have a subtitle file translated into your
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/1.jpg)
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/2.jpg)
 
-**Set Source Language:**
+**Choose your Settings:**
  - Navigate to the 'Options' menu.
  - Choose 'Settings' and adjust the options.
 
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/3.jpg)
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/4.jpg)
 
-**Set Target Language:**
-- In the same menu, select 'Polish' as the target language for translation.
 
 **Begin Translation:**
 - For automatic translation: Click on 'Tools', then select 'Auto-translate'. Choose an online translation service from the list.
