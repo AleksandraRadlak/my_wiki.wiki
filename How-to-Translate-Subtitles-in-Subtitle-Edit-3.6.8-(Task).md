@@ -1,11 +1,57 @@
-## Task
+## How to Translate Subtitles in Subtitle Edit 3.6.8
+
 ### Summary
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+This guide provides a detailed walkthrough for translating subtitles using Subtitle Edit 3.6.8. By following these steps, you will be able to efficiently translate subtitle files from one language to another, leveraging the software's built-in translation features.
+
 ### Prerequisites
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+Before beginning the translation process, ensure you have the following:
+
+   - Subtitle Edit 3.6.8 installed on your computer.
+   - A subtitle file (.srt, .sub, .ssa/.ass., idx, .smi, .sup, USF, SSF, TTML, .vtt or other) ready for translation.
+   - Internet access for online translation services if using automatic translation.
+
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+
+- Open the Subtitle File: Launch Subtitle Edit 3.6.8 and open the subtitle file you wish to translate.
+- Select the Source Language: Go to the 'Language' menu and choose the original language of your subtitle file.
+- Choose the Target Language: Select the language you want to translate your subtitles into.
+- Start Translation:
+  For manual translation: Click on each line of the subtitle and type the translation in the target language.
+  For automatic translation: Use the 'Auto-translate' feature, which utilizes online translation services.
+- Review and Edit Translations: Carefully review the translated subtitles for accuracy and make any necessary edits.
+- Save the Translated File: Once the translation is complete, save the file in the desired subtitle format.
+
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+After completing these steps, you will have a subtitle file translated into your target language. The translated file should be synchronized with the video and ready for use.
+
 ### Example
-_In this section example on performing the steps to achieve the expected result._
+    Open the Subtitle File:
+        Start Subtitle Edit 3.6.8.
+        Click on 'File', then 'Open', and select the English subtitle file for your movie.
+
+    Set Source Language:
+        Navigate to the 'Language' menu.
+        Choose 'English' as the source language.
+
+    Set Target Language:
+        In the same menu, select 'Polish' as the target language for translation.
+
+    Begin Translation:
+        For automatic translation: Click on 'Tools', then select 'Auto-translate'. Choose an online translation service from the list.
+        Wait for the translation process to complete. The subtitles are now translated into Polish.
+
+    Manual Corrections:
+        Review each translated subtitle line.
+        Make manual adjustments where necessary to ensure context and idiomatic expressions are correctly translated.
+        Pay attention to the timing of the subtitles to ensure they match the spoken dialogue in the movie.
+
+    Save the Translated File:
+        After reviewing and editing, go to 'File' and click on 'Save As'.
+        Choose the desired format (e.g., .srt) and save the new Polish subtitle file.
+
+    Testing:
+        Load the movie and the new Polish subtitle file in a media player.
+        Watch segments of the movie to ensure the subtitles appear correctly timed and are contextually accurate.
+        Make any final adjustments in Subtitle Edit if necessary.
+
+By following these steps, you now have a movie with Polish subtitles, accurately translated and synchronized from the original English version.
