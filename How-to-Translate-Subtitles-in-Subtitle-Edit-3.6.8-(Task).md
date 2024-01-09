@@ -30,7 +30,7 @@ After completing these steps, you will have a subtitle file translated into your
 - Start Subtitle Edit 3.6.8.
 - Click on 'File', then 'Open', and select the English subtitle file for your movie.
 
-![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/1%20and%202%20merged.jpg)
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/1.jpg)
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/1%20and%202%20merged.jpg)
 
 **Set Source Language:**
