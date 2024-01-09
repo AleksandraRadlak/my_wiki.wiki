@@ -1,10 +1,16 @@
 ## Subtitle Edit 3.6.8 software features
 
-### Subtitle Edit 3.6.8: what it is
+### Subtitle Edit 3.6.8: What is it?
 Subtitle Edit 3.6.8 is a versatile software tool designed for editing and creating subtitles for video content, enabling users to synchronize, adjust, and translate subtitles with ease and efficiency.
 
-### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+### Subtitle Edit 3.6.8: features
+
+| **Feature** | **Description** |
+ --- | ---
+| Support for Multiple Subtitle Formats |  Compatible with a wide range of subtitle file types, including SubRip (.srt), MicroDVD (.sub), SubStation Alpha (.ssa/.ass), VobSub (.sub/.idx), Adobe Encore DVD, SAMI (.smi), Blu-ray Sup (.sup), Universal Subtitle Format (USF), Structured Subtitle Format (SSF), TTML, and WebVTT (.vtt). |
+| Audio Waveform Visualization | Displays a visual representation of the audio track, aiding in precise subtitle synchronization.|
+| Automatic Timing Adjustment | Automatically adjusts the timing of subtitles to match the dialogue in the video. |
+
 
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
