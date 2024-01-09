@@ -41,8 +41,10 @@ After completing these steps, you will have a subtitle file translated into your
 
 
 **Begin Translation:**
-- For automatic translation: Click on 'Tools', then select 'Auto-translate'. Choose an online translation service from the list.
--Wait for the translation process to complete. The subtitles are now translated into Polish.
+- For manual translation: Click on each line of the subtitle and type the translation in the target language.
+
+- For automatic translation: Click on'Auto-translate'. Choose an online translation service from the list.
+- Wait for the translation process to complete. The subtitles are now translated into Polish.
 
 **Manual Corrections:**
 - Review each translated subtitle line.
