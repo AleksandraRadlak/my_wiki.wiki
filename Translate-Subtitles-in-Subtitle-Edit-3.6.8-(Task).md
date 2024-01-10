@@ -1,7 +1,13 @@
 ## Translate Subtitles in Subtitle Edit 3.6.8
 
-### Summary
+
 This guide provides a detailed walkthrough for translating subtitles using Subtitle Edit 3.6.8. By following these steps, you will be able to efficiently translate subtitle files from one language to another, leveraging the software's built-in translation features.
+
+## **Table of Contents**
+1. [Prerequisites](prerequisites)
+2. [Steps](#steps)
+3. [Result](#result)
+4. [Example](#example)
 
 ### Prerequisites
 Before beginning the translation process, ensure you have the following:
