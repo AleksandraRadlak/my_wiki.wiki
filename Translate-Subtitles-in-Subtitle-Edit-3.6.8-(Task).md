@@ -18,7 +18,14 @@ Before beginning the translation process, ensure you have the following:
 
 ### Steps
 
-![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Prezentacja1foto.jpg)
+- Open the Subtitle File: Launch Subtitle Edit 3.6.8 and open the subtitle file you wish to translate.
+- Open the Video File: Go to "Video" and open the appropriate file.
+- Choose your Settings: Go to the 'Options' menu, and then to "[Settings](https://github.com/AleksandraRadlak/writing-samples-1/wiki/Subtitle-Edit-3.6.8:-optimal-values-for-various-profiles-(reference))" to set max. line lenght, optimal chars/sec. etc.
+- Start Translation:
+  For manual translation: Click on each line of the subtitle and type the translation in the target language.
+  For automatic translation: Use the 'Auto-translate' feature, which utilizes online translation services.
+- Review and Edit Translations: Carefully review the translated subtitles for accuracy and make any necessary edits.
+- Save the Translated File: Once the translation is complete, save the file in the desired subtitle format.
 
 ### Result
 After completing these steps, you will have a subtitle file translated into your target language. The translated file should be synchronized with the video and ready for use.
