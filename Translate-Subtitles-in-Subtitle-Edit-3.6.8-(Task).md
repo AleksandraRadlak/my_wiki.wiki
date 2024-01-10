@@ -4,7 +4,7 @@
 This guide provides a detailed walkthrough for translating subtitles using Subtitle Edit 3.6.8. By following these steps, you will be able to efficiently translate subtitle files from one language to another, leveraging the software's built-in translation features.
 
 ## **Table of Contents**
-1. [Prerequisites](prerequisites)
+1. [Prerequisites](#prerequisites)
 2. [Steps](#steps)
 3. [Result](#result)
 4. [Example](#example)
@@ -31,7 +31,6 @@ Before beginning the translation process, ensure you have the following:
 After completing these steps, you will have a subtitle file translated into your target language. The translated file should be synchronized with the video and ready for use.
 
 ### Example
-
 **Open the Subtitle File:**
 - Start Subtitle Edit 3.6.8.
 - Click on 'File', then 'Open', and select the English subtitle file for your movie.
@@ -53,7 +52,7 @@ After completing these steps, you will have a subtitle file translated into your
 
 
 **Begin Translation:**
-- For **manual translation**: Click on each line of the subtitle and type the translation in the target language.
+- For **manual translation**: Click on each line of the subtitle and type the translation in Polish.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/5.jpg)
 
 - For **automatic translation**: Click on'Auto-translate'. Choose an online translation service from the list.
@@ -76,4 +75,4 @@ After reviewing and editing, go to **'File'** and click on **'Save As'**. Choose
 By following these steps, you now have a movie with Polish subtitles, accurately translated and synchronized from the original English version.
 
 
-(add a paragraph about adding video and sound wave)
+(add a paragraph about sound wave)
