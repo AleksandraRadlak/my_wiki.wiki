@@ -7,16 +7,16 @@ Before setting an alarm on your Android phone, ensure that your device is powere
 
 ### Steps
 
-##### 1. Locate and tap on the "Tools" icon on your screen to open the utility apps.
+#### 1. Locate and tap on the "Tools" icon on your screen to open the utility apps.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%201.png)
 
-##### 2. Within the Tools menu, find and select the "Clock" icon to access the alarm settings.
+#### 2. Within the Tools menu, find and select the "Clock" icon to access the alarm settings.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%202.png)
 
-##### 3. Once the Clock app is open, click on the "plus" icon, usually found at the bottom of the screen, to create a new alarm.
+#### 3. Once the Clock app is open, click on the "plus" icon, usually found at the bottom of the screen, to create a new alarm.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%203.png)
 
-##### 4. Set the desired time for your alarm by selecting "AM" or "PM," and then adjusting the hour and minute dials. Optionally, you can customize the alarm by choosing a specific ringtone, setting it to repeat on certain days, enabling vibration, opting to automatically delete the alarm after it rings, and adding a label for easy identification.
+#### 4. Set the desired time for your alarm by selecting "AM" or "PM," and then adjusting the hour and minute dials. Optionally, you can customize the alarm by choosing a specific ringtone, setting it to repeat on certain days, enabling vibration, opting to automatically delete the alarm after it rings, and adding a label for easy identification.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%204.png)
 
 
