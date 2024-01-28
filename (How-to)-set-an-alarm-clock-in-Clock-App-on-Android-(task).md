@@ -8,10 +8,10 @@ _In this section provide information on the steps, knowledge, or artifacts that 
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%202.png)
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%203.png)
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%204.png)
-![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%205.png)
 
 
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/alarm%20clock%205.png)
+
 ### Example
-_In this section example on performing the steps to achieve the expected result._
+[link to MP4](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/421819684_7512360718787897_3181724233762308529_n.mp4)
