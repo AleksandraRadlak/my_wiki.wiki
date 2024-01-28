@@ -8,5 +8,9 @@ The Android Clock app is a multifunctional time management tool designed for con
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Basic%20features.png)
 
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=PzIMAfhoLak">
+         <img src="https://img.youtube.com/vi/PzIMAfhoLak/0.jpg" style="width:100%;">
+      </a>
+</div>
 
