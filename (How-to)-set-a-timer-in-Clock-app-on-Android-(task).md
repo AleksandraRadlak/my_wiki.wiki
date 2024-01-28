@@ -9,22 +9,22 @@ Before setting a timer on your Android phone, ensure that your device is switche
 ### Steps
 To set a timer for a specific duration on an Android clock app, follow these steps:
 
-##### 1. Open the Clock app on your Android device.
+#### 1. Open the Clock app on your Android device.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Timer%201%20small.png)
 
-##### 2. Tap on the 'Timer' section.
+#### 2. Tap on the 'Timer' section.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Timer%202%20small.png)
 
-##### 3. Set the timer for your desired duration. Most Android timer apps allow you to set hours, minutes, and seconds directly.
+#### 3. Set the timer for your desired duration. Most Android timer apps allow you to set hours, minutes, and seconds directly.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Timer%203a%20small.png)
 
-##### 4. Start the timer by tapping the 'Start' button.
+#### 4. Start the timer by tapping the 'Start' button.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Timer%203%20small.png)
 
 This process is useful for various activities that require time management, like cooking, exercising, or studying. The exact features may vary depending on your device and the clock app version.
 
 ### Result
-The timer will count down and notify you when the set duration has elapsed.
+#### The timer will count down and notify you when the set duration has elapsed.
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Timer%204%20small.png)
 
 ### Video
