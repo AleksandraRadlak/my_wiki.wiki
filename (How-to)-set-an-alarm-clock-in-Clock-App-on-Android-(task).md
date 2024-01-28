@@ -16,6 +16,6 @@ _In this section provide information on the steps, knowledge, or artifacts that 
 ### Example
 <div align="left">
       <a href="https://www.youtube.com/shorts/vf50NWERbkE">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/vf50NWERbkE/0.jpg" style="width:100%;">
       </a>
 </div>
