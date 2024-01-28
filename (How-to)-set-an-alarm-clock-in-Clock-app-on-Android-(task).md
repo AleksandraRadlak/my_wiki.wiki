@@ -1,6 +1,6 @@
-## How to set an alarm clock in Clock App on Android 
+## How to set an alarm clock in Clock app on Android 
 
-This guide will provide a straightforward, step-by-step explanation on how to set an alarm clock on an Android phone, ensuring you never miss an important event or meeting.
+This quick guide will provide a straightforward, step-by-step explanation on how to set an alarm clock on an Android phone, ensuring you never miss an important event or meeting.
 
 ### Prerequisites
 Before setting an alarm on your Android phone, ensure that your device is powered on, has a stable version of the Android operating system installed, and that you have access to the Clock app, which is typically pre-installed on most Android devices.
