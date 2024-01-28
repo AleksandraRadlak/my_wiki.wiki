@@ -4,7 +4,15 @@ _In this section provide a brief summary of the task or procedure information yo
 ### Prerequisites
 _In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/how%20to%20set%20alarm%201.jpg)
+
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/how%20to%20set%20alarm%202.jpg)
+
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/how%20to%20set%20alarm%203.jpg)
+
+![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/how%20to%20set%20alarm%204.jpg)
+
+
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
