@@ -75,4 +75,3 @@ After reviewing and editing, go to **'File'** and click on **'Save As'**. Choose
 By following these steps, you now have a movie with Polish subtitles, accurately translated and synchronized from the original English version.
 
 
-(add a paragraph about sound wave)
