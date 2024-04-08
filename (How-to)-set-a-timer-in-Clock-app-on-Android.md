@@ -1,4 +1,4 @@
-## How to set a timer in Clock app on Android (task)
+## How to set a timer in Clock app on Android 
 > _Disclaimer: This document serves as an example of software documentation and help content on GitHub Wiki for Aleksandra Radlak's technical writing portfolio. Aleksandra Radlak is not affiliated with the Clock app or its developers in any way. This content is created solely for illustrative purposes. Please be aware that the information provided in this guide may be incorrect or outdated as of January, 2024._
 
 This quick guide provides simple instructions on how to set a timer in the Android Clock app, ideal for managing various time-bound tasks efficiently.
