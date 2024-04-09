@@ -7,7 +7,7 @@ The Android Clock app is a multifunctional time management tool designed for con
 ### Basic features
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/Basic%20features.png)
 
-### Video
+### Example
 <div align="left">
       <a href="https://www.youtube.com/watch?v=PzIMAfhoLak">
          <img src="https://img.youtube.com/vi/PzIMAfhoLak/0.jpg" style="width:100%;">
