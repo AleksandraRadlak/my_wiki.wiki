@@ -23,7 +23,7 @@ Before beginning the translation process, ensure you have the following:
 - Choose your Settings: Go to the "Options" menu, and then to "[Settings](https://github.com/AleksandraRadlak/writing-samples-1/wiki/Subtitle-Edit-3.6.8:-optimal-values-for-various-profiles-(reference))" to set max. line lenght, optimal chars/sec. etc.
 - Start Translation:
   For manual translation: Click on each line of the subtitle and type the translation in the target language.
-  For automatic translation: Use the 'Auto-translate' feature, which utilizes online translation services.
+  For automatic translation: Use the "Auto-translate" feature, which utilizes online translation services.
 - Review and Edit Translations: Carefully review the translated subtitles for accuracy and make any necessary edits.
 - Save the Translated File: Once the translation is complete, save the file in the desired subtitle format.
 
@@ -32,8 +32,8 @@ After completing these steps, you will have a subtitle file translated into your
 
 ### Example
 **Open the Subtitle File:**
-- Start Subtitle Edit 3.6.8.
-- Click on 'File', then 'Open', and select the English subtitle file for your movie.
+- Launch Subtitle Edit 3.6.8.
+- Click on "File", then "Open", and select the English subtitle file for your movie.
 
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/1.jpg)
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/2.jpg)
@@ -44,8 +44,8 @@ After completing these steps, you will have a subtitle file translated into your
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/video%203.jpg)
 
 **Choose your Settings:**
- - Navigate to the 'Options' menu.
- - Choose 'Settings' and adjust the options.
+ - Navigate to the "Options" menu.
+ - Choose "Settings" and adjust the options.
 
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/3.jpg)
 ![image](https://github.com/AleksandraRadlak/writing-samples-1/blob/main/4.jpg)
@@ -65,7 +65,7 @@ Wait for the translation process to complete. The subtitles are now translated i
 - Make **manual adjustments** where necessary to ensure context and idiomatic expressions are correctly translated.
 - Pay attention to the **timing** of the subtitles to ensure they match the spoken dialogue in the movie.
 
-After reviewing and editing, go to **'File'** and click on **'Save As'**. Choose the desired format (e.g., .srt) and **save** the new Polish subtitle file.
+After reviewing and editing, go to **"File"** and click on **"Save As"**. Choose the desired format (e.g., .srt) and **save** the new Polish subtitle file.
 
 **Testing:**
 - Load the movie and the new Polish subtitle file in a media player.
